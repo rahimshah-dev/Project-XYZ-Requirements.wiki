@@ -1,0 +1,1 @@
+“This lab helped me understand the importance of organizing requirements using tools like GitHub. I learned how to break down requirements into issues and manage them visually using a Kanban board. At first, it was overwhelming, but once I created the first page and issue, it became easier.”
